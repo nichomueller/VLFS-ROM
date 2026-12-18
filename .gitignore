@@ -1,0 +1,8 @@
+# results written by the scripts (only the mesh of Test 2 is versioned)
+/data/*
+!/data/models/
+
+# machine-specific MPI configuration
+LocalPreferences.toml
+
+*.so
